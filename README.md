@@ -29,7 +29,7 @@ Struktura w PyMOL po nałożeniu na siebie 430D.pdb i 430D_rec.pdb
 <img width="628" height="461" alt="image" src="https://github.com/user-attachments/assets/8be36334-b1f4-4a89-a104-f224c82ee6f0" />
 ```
 Executive: RMSD =    0.557 (620 to 620 atoms)
-RMSD> 0
 ```
-Może to wynikać z tego, że 
+RMSD> 0
 
+Może to wynikać z tego, że 5 atomów modelu uproszczonego nie wystarcza do dokładnego odtworzenia nukleotydu, bo brakujące atomy pochodzą ze sztywnego szablonu, który nie oddaje rzeczywistej konformacji każdego nukleotydu (np. inne wartości kątów torsyjnych). Więc wszystko, co leży między `P` a `C4'` i między `C4'` a zasadą, jest brane z szablonu.
